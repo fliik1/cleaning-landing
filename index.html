@@ -54,7 +54,7 @@
 </section>
 <section class="services-cards" aria-labelledby="service-cards-title"><div class="service-cards-head"><p>Что мы убираем</p><h2 id="service-cards-title">Услуги для разных пространств</h2></div><div class="service-card-grid"><article class="service-card" id="service-flat"><img src="service-apartment.png" alt="Чистая светлая гостиная в квартире"><div><h3>Уборка квартир</h3><p>Поддерживающая, генеральная и после ремонта</p></div></article><article class="service-card" id="service-house"><img src="service-house.png" alt="Светлая чистая гостиная загородного дома"><div><h3>Уборка домов</h3><p>Чистота в комнатах и общих пространствах</p></div></article><article class="service-card" id="service-office"><img src="service-office.png" alt="Чистое рабочее пространство офиса"><div><h3>Уборка офисов</h3><p>Регулярная уборка и уборка после ремонта</p></div></article><article class="service-card" id="service-upholstery"><img src="service-upholstery.png" alt="Профессиональная чистка обивки дивана"><div><h3>Химчистка</h3><p>Мягкая мебель и ковровые покрытия</p></div></article><article class="service-card" id="service-premises"><img src="service-premises.png" alt="Чистый коридор и зона приёма в помещении"><div><h3>Уборка помещений</h3><p>Коммерческие и общие пространства</p></div></article></div></section>
 <section class="process-section" aria-labelledby="process-title"><div class="process-heading"><p>От первого звонка до чистого пространства</p><h2 id="process-title">Как проходит уборка</h2></div><div class="process-steps"><article><span>1</span><div><h3>Обсуждаем задачу</h3><p>Вы рассказываете, какое помещение нужно убрать и когда вам удобно.</p></div></article><article><span>2</span><div><h3>Согласуем план</h3><p>Уточняем состав работ, дату и примерную стоимость до начала уборки.</p></div></article><article><span>3</span><div><h3>Убираем</h3><p>Приезжаем с инвентарём и выполняем согласованные работы.</p></div></article><article><span>4</span><div><h3>Показываем результат</h3><p>Вы осматриваете помещение и принимаете уборку.</p></div></article></div></section>
-<section class="request-section" id="request"><div><h2>Оставить заявку</h2><p>Укажите, как с вами связаться и когда вам удобно провести уборку.</p></div><form class="request-form"><label>Как вас зовут<input type="text" autocomplete="name" placeholder="Имя или имя и фамилия"></label><label>Номер телефона<input type="tel" autocomplete="tel" placeholder="+7 (___) ___-__-__"></label><label>Почта<input type="email" autocomplete="email" placeholder="name@example.com"></label><label>Желательное время уборки<input type="text" placeholder="Например, суббота после 12:00"></label><button type="submit">Оставить заявку</button><small>Демо-форма: данные пока не отправляются</small><p class="request-success" role="status" aria-live="polite" hidden>Спасибо, ваша заявка отправлена. Скоро свяжемся.</p></form></section>
+<section class="request-section" id="request"><div><h2>Оставить заявку</h2><p>Укажите, как с вами связаться и когда вам удобно провести уборку.</p></div><form class="request-form"><label>Как вас зовут<input type="text" name="name" autocomplete="name" placeholder="Имя или имя и фамилия" required maxlength="100"></label><label>Номер телефона<input type="tel" name="phone" autocomplete="tel" placeholder="+7 (___) ___-__-__" required maxlength="30"></label><label>Почта<input type="email" name="email" autocomplete="email" placeholder="name@example.com" maxlength="254"></label><label>Желательное время уборки<input type="text" name="preferred_time" placeholder="Например, суббота после 12:00" maxlength="120"></label><label class="request-honeypot" aria-hidden="true" tabindex="-1">Оставьте это поле пустым<input type="text" name="_honey" tabindex="-1" autocomplete="off"></label><input type="hidden" name="_subject" value="Новая заявка с сайта клининговой компании"><button type="submit">Оставить заявку</button><small>Заявка будет отправлена на электронную почту компании</small><p class="request-success" role="status" aria-live="polite" hidden>Спасибо, ваша заявка отправлена. Скоро свяжемся.</p><p class="request-error" role="alert" hidden>Не удалось отправить заявку. Проверьте соединение и попробуйте ещё раз.</p></form></section>
 <section class="contact-section" id="contacts" aria-labelledby="contact-title"><div class="contact-lead"><h2 id="contact-title">Связаться с нами</h2><p>Расскажите, какое помещение нужно убрать и когда вам удобно. Обсудим состав работ и подходящий формат уборки.</p></div><div class="contact-details"><div><span class="contact-label">Телефон</span><strong>+7 (812) 000-00-00</strong></div><div><span class="contact-label">Почта</span><strong>hello@example.com</strong></div><div><span class="contact-label">Мессенджеры</span><strong>Telegram · VK</strong></div><div><span class="contact-label">Адрес</span><strong>Санкт-Петербург<br>Адрес компании</strong></div><p class="contact-note">Контакты указаны для демонстрации макета</p></div></section><footer class="site-footer"><span>Клининговая компания</span></footer>
 </div>
 <script>const tabs=[...document.querySelectorAll('.price-tab')];const panels=[...document.querySelectorAll('.price-panel')];function showTab(tab){tabs.forEach(t=>{const on=t===tab;t.classList.toggle('active',on);t.setAttribute('aria-selected',on);t.tabIndex=on?0:-1});panels.forEach(p=>{p.hidden=p.dataset.panel!==tab.dataset.target})}tabs.forEach((tab,i)=>{tab.addEventListener('click',()=>showTab(tab));tab.addEventListener('keydown',e=>{if(e.key==='ArrowRight'||e.key==='ArrowLeft'){e.preventDefault();const step=e.key==='ArrowRight'?1:-1;const next=tabs[(i+step+tabs.length)%tabs.length];showTab(next);next.focus()}})});</script>
@@ -134,7 +134,7 @@
 
 .site-header .header-nav a,.site-header .header-nav a:visited{color:#20302d;text-decoration:none}.site-header .header-nav a:hover,.site-header .header-nav a:focus-visible{color:#08766f;text-decoration:none}
 
-.request-success{grid-column:1/-1;margin:0;padding:20px 24px;border-left:3px solid var(--accent);background:#edf6f1;color:var(--ink);font-size:18px;line-height:1.55}.request-form.is-sent label,.request-form.is-sent button,.request-form.is-sent small{display:none}.request-form.is-sent .request-success{display:block}
+.request-honeypot{position:absolute!important;left:-10000px!important;width:1px!important;height:1px!important;overflow:hidden!important}.request-success,.request-error{grid-column:1/-1;margin:0;padding:20px 24px;border-left:3px solid var(--accent);background:#edf6f1;color:var(--ink);font-size:18px;line-height:1.55}.request-success{border-left:3px solid var(--accent);background:#edf6f1;color:var(--ink)}.request-error{border-left:3px solid #b64040;background:#fff2f0;color:#7a2525}.request-form.is-sent label,.request-form.is-sent button,.request-form.is-sent small{display:none}.request-form.is-sent .request-success{display:block}
 </style>
 
 <script>
@@ -170,10 +170,25 @@
 (() => {
  const form=document.querySelector(".request-form");
  if(!form)return;
- form.addEventListener("submit",event=>{
+ form.addEventListener("submit",async event=>{
   event.preventDefault();
-  form.classList.add("is-sent");
-  form.querySelector(".request-success").hidden=false;
+  const button=form.querySelector("button[type=submit]");
+  const success=form.querySelector(".request-success");
+  const error=form.querySelector(".request-error");
+  button.disabled=true;
+  error.hidden=true;
+  button.textContent="Отправляем…";
+  try {
+   const response=await fetch("https://formsubmit.co/ajax/nekitleon922@gmail.com",{method:"POST",body:new FormData(form),headers:{Accept:"application/json"}});
+   const result=await response.json();
+   if(!response.ok||!(result.success===true||result.success==="true"))throw new Error("Submission failed");
+   form.classList.add("is-sent");
+   success.hidden=false;
+  } catch {
+   button.disabled=false;
+   button.textContent="Оставить заявку";
+   error.hidden=false;
+  }
  });
 })();
 </script>
