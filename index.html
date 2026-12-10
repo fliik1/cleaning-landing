@@ -32,18 +32,21 @@
 @media(max-width:980px){.header-main{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:680px){.header-city,.header-social,.header-contact,.header-city small{font-size:14px}}
 .header-city,.header-social,.header-contact,.header-city small{font-family:Arial,Helvetica,sans-serif;font-weight:400;letter-spacing:0}
-.portfolio-return{display:inline-flex;min-width:208px;min-height:44px;align-items:center;justify-content:center;gap:10px;padding:0 16px;border:0;border-radius:8px;background:#83adff;color:#123153;text-decoration:none;font:700 12px/1.2 Manrope,Arial,sans-serif;box-shadow:0 4px 14px rgba(32,48,45,.15);white-space:nowrap}
-.portfolio-return svg{width:16px;height:16px;flex:none}
-.portfolio-return:hover{background:#75a2f4;color:#123153}
-.portfolio-return:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
-.portfolio-return--hero{position:absolute;top:0;left:clamp(16px,5vw,40px);z-index:3}
-.portfolio-return--inline{position:static;margin:16px 0 24px}
-@media(max-width:680px){.portfolio-return{min-width:208px}}</style>
+.portfolio-back{display:inline-flex;min-height:44px;align-items:center;gap:10px;padding:12px 16px;border:1px solid #6f7379;border-radius:8px;background:#17191ae8;color:#f2f2ef;text-decoration:none;font:700 12px/1.2 Manrope,Arial,sans-serif;letter-spacing:.02em;transition:background .22s,color .22s;white-space:nowrap}
+.portfolio-back svg{width:16px;height:16px;flex:none}
+.portfolio-back:hover{background:#83b3ff;color:#17191a}
+.portfolio-back:focus-visible{outline:3px solid #83b3ff;outline-offset:3px}
+.portfolio-back .arrow{transition:transform .28s cubic-bezier(.22,1,.36,1)}
+.portfolio-back:hover .arrow{transform:translateX(-4px)}
+.portfolio-back--hero{position:absolute;top:0;left:clamp(16px,5vw,40px);z-index:90}
+.portfolio-back--inline{position:static;margin:16px 0 24px}
+@media(max-width:680px){.portfolio-back{padding:10px 12px;font-size:11px}}
+@media(prefers-reduced-motion:reduce){.portfolio-back,.portfolio-back .arrow{transition:none}.portfolio-back:hover .arrow{transform:none}}</style>
 </head>
 <body>
 <div class="shell">
 <header class="site-header"><div class="header-main"><div class="wordmark">Клининговая<br>компания<span class="brand-dot">.</span></div><div class="header-city">Санкт-Петербург<br><span>Адрес компании</span><small>Ежедневно с 9:00 до 21:00</small></div><div class="header-social">Напишите нам<br><span>Telegram · VK</span></div><div class="header-contact">Контакты компании<br><span>Телефон и почта</span></div></div><nav class="header-nav" aria-label="Разделы сайта"><a href="#service-flat">Уборка квартир</a><a href="#service-house">Уборка домов</a><a href="#service-office">Уборка офисов</a><a href="#service-upholstery">Химчистка</a><a href="#service-premises">Уборка помещений</a><a href="#prices">Цены</a><a href="#request">Оставить заявку</a><a href="contacts.html">Связаться с нами</a></nav></header>
-<main class="hero"><a class="portfolio-return portfolio-return--hero" href="http://portfolio.nekitlqu.beget.tech/"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M12 19l-7-7 7-7"/></svg><span>Вернуться в портфолио</span></a><div class="hero-copy"><h1>Уборка дома<br>И одной заботой<br>меньше</h1><div class="rule" aria-hidden="true"></div><p class="intro">Убираем квартиры, загородные дома и офисы. Поддерживаем порядок и приводим пространство в чистоту после ремонта.</p></div><figure class="photo-wrap"><img src="clean-interior.png" alt="Светлая чистая гостиная с диваном, растением и большим окном"></figure></main>
+<main class="hero"><a class="portfolio-back portfolio-back--hero" href="http://portfolio.nekitlqu.beget.tech/"><svg class="arrow" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M12 19l-7-7 7-7"/></svg><span>Вернуться в портфолио</span></a><div class="hero-copy"><h1>Уборка дома<br>И одной заботой<br>меньше</h1><div class="rule" aria-hidden="true"></div><p class="intro">Убираем квартиры, загородные дома и офисы. Поддерживаем порядок и приводим пространство в чистоту после ремонта.</p></div><figure class="photo-wrap"><img src="clean-interior.png" alt="Светлая чистая гостиная с диваном, растением и большим окном"></figure></main>
 <section class="reasons" aria-labelledby="reasons-title"><h2 id="reasons-title">4 причины заказать уборку у нас</h2><div class="reasons-grid"><article><span class="reason-no">1</span><h3>Удобное время</h3><p>Согласуем день и время уборки с учётом вашего расписания.</p></article><article><span class="reason-no">2</span><h3>Понятный план</h3><p>До начала работ обсудим, какие помещения и поверхности нужно убрать.</p></article><article><span class="reason-no">3</span><h3>Бережный подход</h3><p>Подбираем способ уборки с учётом материалов и особенностей пространства.</p></article><article><span class="reason-no">4</span><h3>Видимый результат</h3><p>После уборки вы сможете осмотреть пространство и оценить выполненную работу.</p></article></div></section>
 <section class="pricing" id="prices" aria-labelledby="pricing-title">
  <div class="pricing-head"><h2 id="pricing-title">Примерные цены на уборку</h2><p>Условные цены для демонстрации макета. Они не являются предложением услуг.</p></div>
@@ -175,5 +178,4 @@
 
 </body>
 </html>
-
 
